@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>نموذج تسجيل في دورة تدريبية</title>
+</head>
+
+<body>
+    <form>
+        <fieldset style="width: 300px; margin: auto;">
+            <legend align="center">تسجيل في دورة تدريبية</legend>
+
+            <div>
+                <label for="Username">اسم المستخدم:</label><br>
+                <input required id="Username" type="text" placeholder="أدخل اسمك">
+            </div><br>
+
+            <div>
+                <label for="Email">البريد الإلكتروني:</label><br>
+                <input required id="Email" type="email" placeholder="أدخل بريدك الإلكتروني">
+            </div><br>
+
+            <div>
+                <label for="Age">العمر:</label><br>
+                <input required id="Age" type="number" min="10" max="60" placeholder="أدخل عمرك">
+            </div><br>
+
+            <div>
+                <p>نوع الدورة:</p>
+                <input required type="radio" id="fullstack" name="course" value="Full Stack">
+                <label for="fullstack">Full Stack</label>
+
+                <input required type="radio" id="frontend" name="course" value="Front End">
+                <label for="frontend">Front End</label>
+
+                <input required type="radio" id="backend" name="course" value="Back End">
+                <label for="backend">Back End</label>
+            </div><br>
+
+            <div>
+                <label for="favlang">اللغة المفضلة:</label><br>
+                <select required id="favlang" name="favlang">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                    <option value="py">Python</option>
+                    <option value="cpp">C++</option>
+                </select>
+            </div><br>
+
+            <div>
+                <label for="bio">وصف قصير عنك:</label><br>
+                <textarea id="bio" placeholder="اكتب هنا عن نفسك"></textarea>
+            </div><br>
+
+            <div>
+                <input required type="checkbox" id="agree" name="agree">
+                <label for="agree">أوافق على الشروط</label>
+            </div><br>
+
+            <div align="center">
+                <input type="submit" value="سجّل الآن">
+                <input type="reset" value="إعادة تعيين">
+            </div>
+
+        </fieldset>
+    </form>
+
+
+    دي هدية كدا برضو حاجة زيادة اقدر اعملها <a href="./Work.html"><b>هنا</b></a>
+</body>
+
+</html>
